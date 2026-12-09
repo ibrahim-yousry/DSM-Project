@@ -1,0 +1,12 @@
+# Requirements for DSM_Project_Tasks_1-3_Combined.ipynb
+# Tested with Python 3.13 (works with 3.10+)
+
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+requests>=2.31
+
+# To open and run the notebook
+jupyter
+ipykernel
